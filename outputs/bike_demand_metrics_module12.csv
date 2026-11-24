@@ -1,0 +1,3 @@
+model,decision_time,MAE,RMSE,R_squared
+Baseline: the training average for every test day,evening before,1662.978,1983.325,-0.021
+Bike demand model: bike_pred,evening before,586.952,773.488,0.845
